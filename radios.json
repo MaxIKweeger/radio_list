@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "stations": [
+    { "id": "france-inter", "name": "France Inter", "url": "https://icecast.radiofrance.fr/franceinter-midfi.mp3", "logo": "https://www.radiofrance.fr/external/favicons/franceinter/favicon.png" },
+    { "id": "france-info", "name": "France Info", "url": "https://icecast.radiofrance.fr/franceinfo-midfi.mp3", "logo": "https://www.radiofrance.fr/external/favicons/franceinfo/favicon.png" },
+    { "id": "france-culture", "name": "France Culture", "url": "https://icecast.radiofrance.fr/franceculture-midfi.mp3", "logo": "https://www.radiofrance.fr/external/favicons/franceculture/favicon.png" },
+    { "id": "france-musique", "name": "France Musique", "url": "https://icecast.radiofrance.fr/francemusique-midfi.mp3", "logo": "https://www.radiofrance.fr/external/favicons/francemusique/favicon.png" },
+    { "id": "fip", "name": "FIP", "url": "https://icecast.radiofrance.fr/fip-midfi.mp3", "logo": "https://www.radiofrance.fr/external/favicons/fip/favicon.png" },
+    { "id": "mouv", "name": "Mouv'", "url": "https://icecast.radiofrance.fr/mouv-midfi.mp3", "logo": "https://www.radiofrance.fr/external/favicons/mouv/favicon.png" },
+    { "id": "rtl", "name": "RTL", "url": "https://icecast.rtl.fr/rtl-1-44-128", "logo": "" },
+    { "id": "rtl2", "name": "RTL2", "url": "http://icecast.rtl2.fr/rtl2-1-44-128?listen=web", "logo": "" },
+    { "id": "rmc", "name": "RMC", "url": "https://audio.bfmtv.com/rmcradio_128.mp3", "logo": "https://rmc.bfmtv.com/android-icon-192x192.png" },
+    { "id": "europe1", "name": "Europe 1", "url": "https://europe1.lmn.fm/europe1.mp3", "logo": "https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg" },
+    { "id": "nrj", "name": "NRJ", "url": "https://streaming.nrjaudio.fm/ou5k6tirv93h", "logo": "https://cdn.uc.assets.prezly.com/b1be11c1-7593-48e0-b0d3-dfedd93ef5a2/-/preview/512x512/-/format/png/Newsroom%20Icon-NRJ.png" },
+    { "id": "nostalgie", "name": "Nostalgie", "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao", "logo": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png" },
+    { "id": "fun-radio", "name": "Fun Radio", "url": "http://icecast.funradio.fr/fun-1-44-128", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Logo_Fun_Radio_%282021%29.svg/langfr-1280px-Logo_Fun_Radio_%282021%29.svg.png" },
+    { "id": "skyrock", "name": "Skyrock", "url": "http://icecast.skyrock.net/s/natio_mp3_128k", "logo": "https://play-lh.googleusercontent.com/dPiQ01OUKZVfRZUbbb-EVK5g9miS_K-xrxHgmBbynGG-GQ53yt3GzFKr0zUTnb-xswQ=s200-rw" },
+    { "id": "virgin-radio", "name": "Virgin Radio", "url": "http://virginradio.ice.infomaniak.ch/virgin-radio.aac", "logo": "" },
+    { "id": "radio-nova", "name": "Radio Nova", "url": "http://novazz.ice.infomaniak.ch/novazz-128.mp3", "logo": "" },
+    { "id": "radio-classique", "name": "Radio Classique", "url": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3", "logo": "" }
+  ]
+}
