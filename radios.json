@@ -18,6 +18,20 @@
     { "id": "skyrock", "name": "Skyrock", "url": "http://icecast.skyrock.net/s/natio_mp3_128k", "logo": "https://play-lh.googleusercontent.com/dPiQ01OUKZVfRZUbbb-EVK5g9miS_K-xrxHgmBbynGG-GQ53yt3GzFKr0zUTnb-xswQ=s200-rw" },
     { "id": "virgin-radio", "name": "Virgin Radio", "url": "http://virginradio.ice.infomaniak.ch/virgin-radio.aac", "logo": "https://www.google.com/s2/favicons?domain=virginradio.fr&sz=256" },
     { "id": "radio-nova", "name": "Radio Nova", "url": "http://novazz.ice.infomaniak.ch/novazz-128.mp3", "logo": "https://www.google.com/s2/favicons?domain=nova.fr&sz=256" },
-    { "id": "radio-classique", "name": "Radio Classique", "url": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=radioclassique.fr&sz=256" }
+    { "id": "radio-classique", "name": "Radio Classique", "url": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=radioclassique.fr&sz=256" },
+    { "id": "cherie-fm", "name": "Chérie FM", "url": "https://cdnradio.streamakaci.com/cheriefm1.mp3", "logo": "https://www.google.com/s2/favicons?domain=cheriefm.fr&sz=256" },
+    { "id": "oui-fm", "name": "OUI FM", "url": "https://ouifm.ice.infomaniak.ch/ouifm-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=ouifm.fr&sz=256" },
+    { "id": "latina", "name": "Latina", "url": "http://start-latina.ice.infomaniak.ch/start-latina-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=latina.fr&sz=256" },
+    { "id": "jazz-radio", "name": "Jazz Radio", "url": "http://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=jazzradio.fr&sz=256" },
+    { "id": "radio-fg", "name": "Radio FG", "url": "https://radiofg.impek.com/fg.mp3", "logo": "https://www.google.com/s2/favicons?domain=radiofg.com&sz=256" },
+    { "id": "rire-et-chansons", "name": "Rire et Chansons", "url": "https://streaming.nrjaudio.fm/ou8o8xgk7oiu", "logo": "https://www.google.com/s2/favicons?domain=rireetchansons.fr&sz=256" },
+    { "id": "generations", "name": "Générations", "url": "https://generationfm.ice.infomaniak.ch/generationfm-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=generations.fr&sz=256" },
+    { "id": "alouette", "name": "Alouette", "url": "https://alouette.ice.infomaniak.ch/alouette-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=alouette.fr&sz=256" },
+    { "id": "sud-radio", "name": "Sud Radio", "url": "https://live.sudradio.fr/sudradio-mp3-128", "logo": "https://www.google.com/s2/favicons?domain=sudradio.fr&sz=256" },
+    { "id": "rfi", "name": "RFI", "url": "https://rfimonde-96k.ice.infomaniak.ch/rfimonde-96k.mp3", "logo": "https://www.google.com/s2/favicons?domain=rfi.fr&sz=256" },
+    { "id": "beur-fm", "name": "Beur FM", "url": "http://broadcast.infomaniak.ch/beurfm-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=beurfm.net&sz=256" },
+    { "id": "rcf", "name": "RCF", "url": "https://rcf.streamakaci.com/rcfdigital.mp3", "logo": "https://www.google.com/s2/favicons?domain=rcf.fr&sz=256" },
+    { "id": "chante-france", "name": "Chante France", "url": "https://chantefrance.ice.infomaniak.ch/chantefrance-128.mp3", "logo": "https://www.google.com/s2/favicons?domain=chantefrance.com&sz=256" },
+    { "id": "voltage", "name": "Voltage", "url": "http://start-voltage.ice.infomaniak.ch/start-voltage-high.mp3", "logo": "https://www.google.com/s2/favicons?domain=voltage.fr&sz=256" }
   ]
 }
